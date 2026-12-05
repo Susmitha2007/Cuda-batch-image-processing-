@@ -1,5 +1,6 @@
 # GPU-Accelerated Batch Image Processing with CUDA and NPP
 
+
 **Author:** Nara Guna Susmitha
 **Course:** CUDA at Scale for the Enterprise, capstone project
 
